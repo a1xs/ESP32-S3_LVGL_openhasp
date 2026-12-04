@@ -26,36 +26,39 @@
 
 {"page":1,"id":2,"obj":"label","x":15,"y":55,"h":30,"w":480,"text":"Weather & Climate", "text_color":"#FFF","text_font": 24}
 
-{"page":1,"id":11,"obj":"obj","x":15,"y":90,"w":140,"h":85,"radius":15,"bg_color":"#000","click":true, "border_color": "#FFF", "bg_opa": 128}
+{"page":1,"id":11,"obj":"obj","x":15,"y":90,"w":290,"h":85,"radius":15,"bg_color":"#000","click":true,"border_color":"#FFF","bg_opa":128}
 {"page":1,"id":12,"obj":"img","src":"L:/weather-app.png","x":25,"y":105,"w":33,"h":33,"auto_size":false,"click":false}
-{"page":1,"id":13,"obj":"label","x":90,"y":100,"h":30,"w":60,"text":"--°C", "text_color":"#FFF","text_font": 24, "click":false}
-{"page":1,"id":14,"obj":"label","x":90,"y":130,"h":25,"w":60,"text":"--%", "text_color":"#FFF","text_font": 18, "click":false}
-{"page":1,"id":15,"obj":"label","x":25,"y":145,"h":25,"w":120,"text":"Weather", "text_color":"#FFF","text_font": 16, "click":false}
+{"page":1,"id":13,"obj":"label","x":90,"y":95,"h":30,"w":100,"text":"--°C","text_color":"#FFF","text_font":24,"click":false}
+{"page":1,"id":14,"obj":"label","x":90,"y":125,"h":25,"w":100,"text":"--%","text_color":"#FFF","text_font":18,"click":false}
+{"page":1,"id":15,"obj":"label","x":25,"y":145,"h":25,"w":180,"text":"Weather","text_color":"#FFF","text_font":16,"click":false}
+{"page":1,"id":16,"obj":"label","x":220,"y":100,"h":25,"w":100,"text":"Feels °C","text_color":"#FFF","text_font":18,"click":false}
+{"page":1,"id":17,"obj":"label","x":220,"y":122,"h":25,"w":100,"text":"Pressure","text_color":"#FFF","text_font":18,"click":false}
+{"page":1,"id":18,"obj":"label","x":220,"y":145,"h":25,"w":100,"text":"Description","text_color":"#FFF","text_font":18,"click":false}
 
-{"page":1,"id":21,"obj":"obj","x":165,"y":90,"w":140,"h":85,"radius":15,"bg_color":"#4caf50","click":false, "border_color": "#FFF", "bg_opa": 255}
-{"page":1,"id":22,"obj":"label","x":175,"y":90,"h":35,"w":60,"text":"\uE210", "text_color":"#FFF","text_font": 32, "click":false}
-{"page":1,"id":23,"obj":"label","x":215,"y":100,"h":30,"w":85,"text":"N 0", "text_color":"#FFF","text_font": 20, "click":false}
-{"page":1,"id":24,"obj":"label","x":175,"y":135,"h":30,"w":120,"text":"Wind km/h", "text_color":"#FFF","text_font": 16, "click":false}
+{"page":1,"id":21,"obj":"obj","x":315,"y":90,"w":140,"h":85,"radius":15,"bg_color":"#4caf50","click":false,"border_color":"#FFF","bg_opa":255}
+{"page":1,"id":22,"obj":"label","x":325,"y":90,"h":35,"w":60,"text":"\uE210","text_color":"#FFF","text_font":32,"click":false}
+{"page":1,"id":23,"obj":"label","x":365,"y":100,"h":30,"w":75,"text":"N 0","text_color":"#FFF","text_font":20,"click":false}
+{"page":1,"id":24,"obj":"label","x":325,"y":135,"h":30,"w":120,"text":"Wind km/h","text_color":"#FFF","text_font":16,"click":false}
 
-{"page":1,"id":31,"obj":"obj","x":315,"y":90,"w":150,"h":85,"radius":15,"bg_color":"#4caf50","click":false, "border_color": "#FFF", "bg_opa": 255}
-{"page":1,"id":32,"obj":"label","x":325,"y":90,"h":35,"w":60,"text":"\uE50F", "text_color":"#FFF","text_font": 32, "click":false}
-{"page":1,"id":33,"obj":"label","x":390,"y":100,"h":30,"w":70,"text":"--°C", "text_color":"#FFF","text_font": 24, "click":false}
-{"page":1,"id":34,"obj":"label","x":325,"y":135,"h":30,"w":130,"text":"AC Outdoor Temp", "text_color":"#FFF","text_font": 16, "click":false}
+{"page":1,"id":31,"obj":"obj","x":15,"y":180,"w":140,"h":85,"radius":15,"bg_color":"#4caf50","click":false,"border_color":"#FFF","bg_opa":255}
+{"page":1,"id":32,"obj":"label","x":25,"y":180,"h":35,"w":60,"text":"\uE50F","text_color":"#FFF","text_font":32,"click":false}
+{"page":1,"id":33,"obj":"label","x":85,"y":190,"h":30,"w":70,"text":"--°C","text_color":"#FFF","text_font":24,"click":false}
+{"page":1,"id":34,"obj":"label","x":25,"y":225,"h":30,"w":130,"text":"AC Outdoor Temp","text_color":"#FFF","text_font":16,"click":false}
 
-{"page":1,"id":41,"obj":"obj","x":15,"y":180,"w":140,"h":85,"radius":15,"bg_color":"#4caf50","click":true, "border_side":0, "bg_opa": 255}
-{"page":1,"id":42,"obj":"label","x":20,"y":180,"h":35,"w":60,"text":"\uE238", "text_color":"#FFF","text_font": 32, "click":false}
-{"page":1,"id":43,"obj":"label","x":90,"y":190,"h":30,"w":60,"text":"--", "text_color":"#FFF","text_font": 24, "click":false}
-{"page":1,"id":44,"obj":"label","x":25,"y":225,"h":30,"w":120,"text":"CO2 ppm", "text_color":"#FFF","text_font": 16, "click":false}
+{"page":1,"id":41,"obj":"obj","x":165,"y":180,"w":140,"h":85,"radius":15,"bg_color":"#4caf50","click":true,"border_side":0,"bg_opa":255}
+{"page":1,"id":42,"obj":"label","x":175,"y":180,"h":35,"w":60,"text":"\uE238","text_color":"#FFF","text_font":32,"click":false}
+{"page":1,"id":43,"obj":"label","x":235,"y":190,"h":30,"w":60,"text":"--","text_color":"#FFF","text_font":24,"click":false}
+{"page":1,"id":44,"obj":"label","x":175,"y":225,"h":30,"w":120,"text":"CO2 ppm","text_color":"#FFF","text_font":16,"click":false}
 
-{"page":1,"id":51,"obj":"obj","x":165,"y":180,"w":150,"h":85,"radius":15,"bg_color":"#000","click":true, "border_side":0, "bg_opa": 128}
-{"page":1,"id":52,"obj":"label","x":175,"y":180,"h":35,"w":60,"text":"\uE70D", "text_color":"#ff9e00","text_font": 32, "click":false}
-{"page":1,"id":53,"obj":"label","x":245,"y":190,"h":30,"w":65,"text":"--", "text_color":"#FFF","text_font": 20, "click":false}
-{"page":1,"id":54,"obj":"label","x":175,"y":225,"h":30,"w":130,"text":"Vacuum", "text_color":"#FFF","text_font": 16, "click":false}
+{"page":1,"id":51,"obj":"obj","x":315,"y":180,"w":140,"h":85,"radius":15,"bg_color":"#000","click":true,"border_side":0,"bg_opa":128}
+{"page":1,"id":52,"obj":"label","x":325,"y":180,"h":35,"w":60,"text":"\uE70D","text_color":"#ff9e00","text_font":32,"click":false}
+{"page":1,"id":53,"obj":"label","x":385,"y":190,"h":30,"w":65,"text":"--","text_color":"#FFF","text_font":20,"click":false}
+{"page":1,"id":54,"obj":"label","x":325,"y":225,"h":30,"w":120,"text":"Vacuum","text_color":"#FFF","text_font":16,"click":false}
 
-{"page":1,"id":61,"obj":"obj","x":325,"y":180,"w":140,"h":85,"radius":15,"bg_color":"#000","click":true, "border_side":0, "bg_opa": 128}
-{"page":1,"id":62,"obj":"label","x":335,"y":180,"h":35,"w":60,"text":"\uE51B", "text_color":"#ff9e00","text_font": 32, "click":false}
-{"page":1,"id":63,"obj":"label","x":335,"y":225,"h":30,"w":120,"text":"Timer", "text_color":"#FFF","text_font": 16, "click":false}
-{"page":1,"id":64,"obj":"label","x":400,"y":190,"h":55,"w":60,"text":"Off", "text_color":"#FFF","text_font": 16, "click":false}
+{"page":1,"id":61,"obj":"obj","x":15,"y":270,"w":140,"h":85,"radius":15,"bg_color":"#000","click":true,"border_side":0,"bg_opa":128}
+{"page":1,"id":62,"obj":"label","x":25,"y":270,"h":35,"w":60,"text":"\uE51B","text_color":"#ff9e00","text_font":32,"click":false}
+{"page":1,"id":63,"obj":"label","x":25,"y":315,"h":30,"w":120,"text":"Timer","text_color":"#FFF","text_font":16,"click":false}
+{"page":1,"id":64,"obj":"label","x":95,"y":280,"h":55,"w":60,"text":"Off","text_color":"#FFF","text_font":16,"click":false}
 
 {"page":2,"id":2,"obj":"label","x":15,"y":55,"h":30,"w":480,"text":"Kitchen", "text_color":"#FFF","text_font": 24, "click":false}
 
